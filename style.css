@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    background-color: rgb(218, 214, 214);
+}
+h1{
+    display: flex;
+    justify-content: center;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 42px;
+    color: rgba(177, 73, 215, 0.925);
+    margin-top: 20px;
+}
+
+.mainContainer{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.gameContainer{
+    display: grid;
+    grid-template-columns: repeat(3,10vh);
+    grid-template-rows: repeat(3,10vh);
+    position: relative;
+
+}
+.line{
+    border-radius: 128px;
+    background-color: #804d4d;
+    height: 3px;
+    width: 0vh;
+    position: absolute;
+    transition: width 1s ease-in-out;
+}
+
+.box{
+    border: 4px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.box:hover{
+    background-color: rgb(163, 202, 202);
+}
+
+.boxText{
+    font-size: 2rem;
+}
+
+.bt{
+    border-top: 0px;
+}
+
+.br{
+    border-right: 0px;
+}
+
+.bb{
+    border-bottom: 0px;
+}
+
+.bl{
+    border-left: 0px;
+}
+
+.infoBox{
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin-left: 10vh;
+}
+
+.info{
+    font-size: 20px;
+}
+
+button#reset {
+    margin: 10px;
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 9px;
+    background-color: #c4c1c1;
+}
+img{
+    width: 0px;
+    animation: width 1s ease-in-out;
+}
+
